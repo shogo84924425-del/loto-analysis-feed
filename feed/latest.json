@@ -3,22 +3,91 @@
     "loto6": {
       "error": "WORKER_UNAVAILABLE_OR_FAILED",
       "game": "loto6",
-      "mirroredAt": "2026-12-02T16:45:33Z",
+      "mirroredAt": "2026-12-03T13:48:51Z",
       "predictions": [],
       "schemaVersion": 1,
       "sourceHttpStatus": 503,
       "status": "FAILED"
     },
     "loto7": {
-      "error": "WORKER_UNAVAILABLE_OR_FAILED",
+      "analysisEndIssue": 705,
+      "analysisStartIssue": 606,
       "game": "loto7",
-      "mirroredAt": "2026-12-02T16:45:33Z",
-      "predictions": [],
+      "mirroredAt": "2026-12-03T13:48:51Z",
+      "predictions": [
+        {
+          "label": "A",
+          "numbers": [
+            5,
+            7,
+            10,
+            22,
+            24,
+            31,
+            34
+          ]
+        },
+        {
+          "label": "B",
+          "numbers": [
+            1,
+            9,
+            12,
+            13,
+            31,
+            34,
+            36
+          ]
+        },
+        {
+          "label": "C",
+          "numbers": [
+            3,
+            4,
+            14,
+            17,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "label": "D",
+          "numbers": [
+            6,
+            15,
+            16,
+            18,
+            21,
+            33,
+            37
+          ]
+        },
+        {
+          "label": "E",
+          "numbers": [
+            8,
+            13,
+            19,
+            20,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "purchaseCutoffOfficiallyVerified": false,
+      "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
-      "sourceHttpStatus": 503,
-      "status": "FAILED"
+      "sixChecksComplete": true,
+      "sourceCheckedAt": "2026-12-03T13:00:29.525Z",
+      "status": "SUCCESS",
+      "targetDrawDate": "2026-12-04",
+      "targetIssue": 706,
+      "verificationLevel": "SECONDARY_CROSSCHECK_100",
+      "verified100": true
     }
   },
-  "mirroredAt": "2026-12-02T16:45:33Z",
+  "mirroredAt": "2026-12-03T13:48:51Z",
   "schemaVersion": 1
 }
