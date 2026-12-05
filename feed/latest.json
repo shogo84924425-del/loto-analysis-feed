@@ -3,7 +3,7 @@
     "loto6": {
       "error": "WORKER_UNAVAILABLE_OR_FAILED",
       "game": "loto6",
-      "mirroredAt": "2026-12-05T02:52:16Z",
+      "mirroredAt": "2026-12-05T19:28:37Z",
       "predictions": [],
       "schemaVersion": 1,
       "sourceHttpStatus": 503,
@@ -13,7 +13,7 @@
       "analysisEndIssue": 706,
       "analysisStartIssue": 607,
       "game": "loto7",
-      "mirroredAt": "2026-12-05T02:52:16Z",
+      "mirroredAt": "2026-12-05T19:28:37Z",
       "predictions": [
         {
           "label": "A",
@@ -80,7 +80,7 @@
       "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
       "sixChecksComplete": true,
-      "sourceCheckedAt": "2026-12-05T02:15:32.049Z",
+      "sourceCheckedAt": "2026-12-05T19:00:30.319Z",
       "status": "SUCCESS",
       "targetDrawDate": "2026-12-11",
       "targetIssue": 707,
@@ -88,6 +88,6 @@
       "verified100": true
     }
   },
-  "mirroredAt": "2026-12-05T02:52:16Z",
+  "mirroredAt": "2026-12-05T19:28:37Z",
   "schemaVersion": 1
 }
