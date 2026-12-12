@@ -1,24 +1,157 @@
 {
   "games": {
     "loto6": {
-      "error": "WORKER_UNAVAILABLE_OR_FAILED",
+      "analysisEndIssue": 2162,
+      "analysisStartIssue": 2063,
       "game": "loto6",
-      "mirroredAt": "2026-12-12T04:29:03Z",
-      "predictions": [],
+      "mirroredAt": "2026-12-12T10:29:23Z",
+      "predictions": [
+        {
+          "label": "A",
+          "numbers": [
+            8,
+            14,
+            15,
+            18,
+            37,
+            42
+          ]
+        },
+        {
+          "label": "B",
+          "numbers": [
+            5,
+            8,
+            18,
+            25,
+            32,
+            43
+          ]
+        },
+        {
+          "label": "C",
+          "numbers": [
+            3,
+            10,
+            19,
+            26,
+            34,
+            35
+          ]
+        },
+        {
+          "label": "D",
+          "numbers": [
+            7,
+            13,
+            22,
+            27,
+            30,
+            38
+          ]
+        },
+        {
+          "label": "E",
+          "numbers": [
+            4,
+            6,
+            11,
+            31,
+            33,
+            39
+          ]
+        }
+      ],
+      "purchaseCutoffOfficiallyVerified": false,
+      "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
-      "sourceHttpStatus": 503,
-      "status": "FAILED"
+      "sixChecksComplete": true,
+      "sourceCheckedAt": "2026-12-12T10:15:28.983Z",
+      "status": "SUCCESS",
+      "targetDrawDate": "2026-12-14",
+      "targetIssue": 2163,
+      "verificationLevel": "SECONDARY_CROSSCHECK_100",
+      "verified100": true
     },
     "loto7": {
-      "error": "WORKER_UNAVAILABLE_OR_FAILED",
+      "analysisEndIssue": 707,
+      "analysisStartIssue": 608,
       "game": "loto7",
-      "mirroredAt": "2026-12-12T04:29:03Z",
-      "predictions": [],
+      "mirroredAt": "2026-12-12T10:29:23Z",
+      "predictions": [
+        {
+          "label": "A",
+          "numbers": [
+            1,
+            9,
+            12,
+            18,
+            22,
+            31,
+            36
+          ]
+        },
+        {
+          "label": "B",
+          "numbers": [
+            7,
+            12,
+            13,
+            16,
+            23,
+            28,
+            34
+          ]
+        },
+        {
+          "label": "C",
+          "numbers": [
+            8,
+            10,
+            17,
+            21,
+            25,
+            26,
+            29
+          ]
+        },
+        {
+          "label": "D",
+          "numbers": [
+            2,
+            5,
+            14,
+            20,
+            29,
+            30,
+            37
+          ]
+        },
+        {
+          "label": "E",
+          "numbers": [
+            10,
+            11,
+            13,
+            19,
+            24,
+            27,
+            32
+          ]
+        }
+      ],
+      "purchaseCutoffOfficiallyVerified": false,
+      "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
-      "sourceHttpStatus": 503,
-      "status": "FAILED"
+      "sixChecksComplete": true,
+      "sourceCheckedAt": "2026-12-12T10:00:29.363Z",
+      "status": "SUCCESS",
+      "targetDrawDate": "2026-12-18",
+      "targetIssue": 708,
+      "verificationLevel": "SECONDARY_CROSSCHECK_100",
+      "verified100": true
     }
   },
-  "mirroredAt": "2026-12-12T04:29:03Z",
+  "mirroredAt": "2026-12-12T10:29:23Z",
   "schemaVersion": 1
 }
