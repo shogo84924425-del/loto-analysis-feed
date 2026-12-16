@@ -4,7 +4,7 @@
       "analysisEndIssue": 2163,
       "analysisStartIssue": 2064,
       "game": "loto6",
-      "mirroredAt": "2026-12-15T15:23:05Z",
+      "mirroredAt": "2026-12-16T05:12:48Z",
       "predictions": [
         {
           "label": "A",
@@ -66,7 +66,7 @@
       "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
       "sixChecksComplete": true,
-      "sourceCheckedAt": "2026-12-15T15:00:27.396Z",
+      "sourceCheckedAt": "2026-12-16T05:00:27.513Z",
       "status": "SUCCESS",
       "targetDrawDate": "2026-12-17",
       "targetIssue": 2164,
@@ -77,7 +77,7 @@
       "analysisEndIssue": 707,
       "analysisStartIssue": 608,
       "game": "loto7",
-      "mirroredAt": "2026-12-15T15:23:05Z",
+      "mirroredAt": "2026-12-16T05:12:48Z",
       "predictions": [
         {
           "label": "A",
@@ -144,7 +144,7 @@
       "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
       "sixChecksComplete": true,
-      "sourceCheckedAt": "2026-12-15T15:00:32.632Z",
+      "sourceCheckedAt": "2026-12-16T05:00:32.449Z",
       "status": "SUCCESS",
       "targetDrawDate": "2026-12-18",
       "targetIssue": 708,
@@ -152,6 +152,6 @@
       "verified100": true
     }
   },
-  "mirroredAt": "2026-12-15T15:23:05Z",
+  "mirroredAt": "2026-12-16T05:12:48Z",
   "schemaVersion": 1
 }
