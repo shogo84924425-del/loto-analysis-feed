@@ -2,7 +2,7 @@
   "analysisEndIssue": 2164,
   "analysisStartIssue": 2065,
   "game": "loto6",
-  "mirroredAt": "2026-12-18T16:54:41Z",
+  "mirroredAt": "2026-12-18T23:35:17Z",
   "predictions": [
     {
       "label": "A",
@@ -64,7 +64,7 @@
   "scheduleVerification": "UNOFFICIAL_ESTIMATE",
   "schemaVersion": 1,
   "sixChecksComplete": true,
-  "sourceCheckedAt": "2026-12-18T16:00:27.342Z",
+  "sourceCheckedAt": "2026-12-18T23:00:27.289Z",
   "status": "SUCCESS",
   "targetDrawDate": "2026-12-21",
   "targetIssue": 2165,
