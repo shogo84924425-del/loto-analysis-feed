@@ -1,62 +1,62 @@
 {
-  "analysisEndIssue": 2164,
-  "analysisStartIssue": 2065,
+  "analysisEndIssue": 2165,
+  "analysisStartIssue": 2066,
   "game": "loto6",
-  "mirroredAt": "2026-12-21T00:22:03Z",
+  "mirroredAt": "2026-12-21T20:25:58Z",
   "predictions": [
     {
       "label": "A",
       "numbers": [
-        1,
+        5,
         8,
-        16,
-        28,
-        35,
-        43
+        18,
+        27,
+        40,
+        41
       ]
     },
     {
       "label": "B",
       "numbers": [
+        4,
         6,
-        9,
-        11,
-        35,
+        16,
         36,
-        40
+        37,
+        43
       ]
     },
     {
       "label": "C",
       "numbers": [
-        5,
-        13,
+        2,
+        11,
         14,
-        15,
-        26,
-        42
+        24,
+        29,
+        35
       ]
     },
     {
       "label": "D",
       "numbers": [
-        2,
-        18,
-        19,
-        31,
-        32,
-        37
+        10,
+        17,
+        20,
+        21,
+        26,
+        30
       ]
     },
     {
       "label": "E",
       "numbers": [
+        1,
         7,
-        12,
-        20,
-        25,
-        29,
-        38
+        9,
+        22,
+        34,
+        42
       ]
     }
   ],
@@ -64,10 +64,10 @@
   "scheduleVerification": "UNOFFICIAL_ESTIMATE",
   "schemaVersion": 1,
   "sixChecksComplete": true,
-  "sourceCheckedAt": "2026-12-21T00:00:27.173Z",
+  "sourceCheckedAt": "2026-12-21T20:15:27.567Z",
   "status": "SUCCESS",
-  "targetDrawDate": "2026-12-21",
-  "targetIssue": 2165,
+  "targetDrawDate": "2026-12-24",
+  "targetIssue": 2166,
   "verificationLevel": "SECONDARY_CROSSCHECK_100",
   "verified100": true
 }
