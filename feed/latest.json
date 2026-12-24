@@ -1,83 +1,19 @@
 {
   "games": {
     "loto6": {
-      "analysisEndIssue": 2165,
-      "analysisStartIssue": 2066,
+      "error": "WORKER_UNAVAILABLE_OR_FAILED",
       "game": "loto6",
-      "mirroredAt": "2026-12-24T01:23:10Z",
-      "predictions": [
-        {
-          "label": "A",
-          "numbers": [
-            5,
-            8,
-            18,
-            27,
-            40,
-            41
-          ]
-        },
-        {
-          "label": "B",
-          "numbers": [
-            4,
-            6,
-            16,
-            36,
-            37,
-            43
-          ]
-        },
-        {
-          "label": "C",
-          "numbers": [
-            2,
-            11,
-            14,
-            24,
-            29,
-            35
-          ]
-        },
-        {
-          "label": "D",
-          "numbers": [
-            10,
-            17,
-            20,
-            21,
-            26,
-            30
-          ]
-        },
-        {
-          "label": "E",
-          "numbers": [
-            1,
-            7,
-            9,
-            22,
-            34,
-            42
-          ]
-        }
-      ],
-      "purchaseCutoffOfficiallyVerified": false,
-      "scheduleVerification": "UNOFFICIAL_ESTIMATE",
+      "mirroredAt": "2026-12-24T17:54:56Z",
+      "predictions": [],
       "schemaVersion": 1,
-      "sixChecksComplete": true,
-      "sourceCheckedAt": "2026-12-24T01:00:27.276Z",
-      "status": "SUCCESS",
-      "targetDrawDate": "2026-12-24",
-      "targetIssue": 2166,
-      "verificationLevel": "SECONDARY_CROSSCHECK_100",
-      "verified100": true
+      "sourceHttpStatus": 503,
+      "status": "FAILED"
     },
     "loto7": {
       "analysisEndIssue": 708,
       "analysisStartIssue": 609,
       "game": "loto7",
-      "mirroredAt": "2026-12-24T01:23:10Z",
+      "mirroredAt": "2026-12-24T17:54:56Z",
       "predictions": [
         {
           "label": "A",
@@ -144,7 +80,7 @@
       "scheduleVerification": "UNOFFICIAL_ESTIMATE",
       "schemaVersion": 1,
       "sixChecksComplete": true,
-      "sourceCheckedAt": "2026-12-24T01:00:31.663Z",
+      "sourceCheckedAt": "2026-12-24T17:00:30.545Z",
       "status": "SUCCESS",
       "targetDrawDate": "2026-12-25",
       "targetIssue": 709,
@@ -152,6 +88,6 @@
       "verified100": true
     }
   },
-  "mirroredAt": "2026-12-24T01:23:10Z",
+  "mirroredAt": "2026-12-24T17:54:56Z",
   "schemaVersion": 1
 }
