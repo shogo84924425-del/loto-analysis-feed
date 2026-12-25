@@ -1,9 +1,73 @@
 {
-  "error": "WORKER_UNAVAILABLE_OR_FAILED",
+  "analysisEndIssue": 2166,
+  "analysisStartIssue": 2067,
   "game": "loto6",
-  "mirroredAt": "2026-12-24T17:54:56Z",
-  "predictions": [],
+  "mirroredAt": "2026-12-25T00:04:58Z",
+  "predictions": [
+    {
+      "label": "A",
+      "numbers": [
+        6,
+        8,
+        18,
+        27,
+        35,
+        41
+      ]
+    },
+    {
+      "label": "B",
+      "numbers": [
+        8,
+        11,
+        15,
+        18,
+        32,
+        43
+      ]
+    },
+    {
+      "label": "C",
+      "numbers": [
+        10,
+        14,
+        16,
+        21,
+        26,
+        33
+      ]
+    },
+    {
+      "label": "D",
+      "numbers": [
+        1,
+        5,
+        22,
+        37,
+        39,
+        42
+      ]
+    },
+    {
+      "label": "E",
+      "numbers": [
+        12,
+        17,
+        19,
+        23,
+        31,
+        42
+      ]
+    }
+  ],
+  "purchaseCutoffOfficiallyVerified": false,
+  "scheduleVerification": "UNOFFICIAL_ESTIMATE",
   "schemaVersion": 1,
-  "sourceHttpStatus": 503,
-  "status": "FAILED"
+  "sixChecksComplete": true,
+  "sourceCheckedAt": "2026-12-25T00:00:27.330Z",
+  "status": "SUCCESS",
+  "targetDrawDate": "2026-12-28",
+  "targetIssue": 2167,
+  "verificationLevel": "SECONDARY_CROSSCHECK_100",
+  "verified100": true
 }
